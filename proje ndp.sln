@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32929.385
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "proje ndp", "proje ndp\proje ndp.csproj", "{48AA6E35-7050-4CE6-8E11-3ECE7F45D0E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ödevi", "ödevi\ödevi.csproj", "{1DDA7009-E59E-49BE-A246-78BDA8B9FE39}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{48AA6E35-7050-4CE6-8E11-3ECE7F45D0E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48AA6E35-7050-4CE6-8E11-3ECE7F45D0E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48AA6E35-7050-4CE6-8E11-3ECE7F45D0E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48AA6E35-7050-4CE6-8E11-3ECE7F45D0E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DDA7009-E59E-49BE-A246-78BDA8B9FE39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DDA7009-E59E-49BE-A246-78BDA8B9FE39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DDA7009-E59E-49BE-A246-78BDA8B9FE39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DDA7009-E59E-49BE-A246-78BDA8B9FE39}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3C09CFC-A383-45A5-8EC6-B413013C29E0}
+	EndGlobalSection
+EndGlobal

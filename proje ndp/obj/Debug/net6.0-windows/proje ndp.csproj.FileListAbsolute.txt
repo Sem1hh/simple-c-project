@@ -1,0 +1,20 @@
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\proje ndp.exe
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\proje ndp.deps.json
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\proje ndp.runtimeconfig.json
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\proje ndp.dll
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\proje ndp.pdb
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\ödevi.dll
+C:\Users\semih\source\repos\proje ndp\proje ndp\bin\Debug\net6.0-windows\ödevi.pdb
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.csproj.AssemblyReference.cache
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje_ndp.Form1.resources
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.csproj.GenerateResource.cache
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.AssemblyInfoInputs.cache
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.AssemblyInfo.cs
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.csproj.CoreCompileInputs.cache
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.csproj.CopyComplete
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.dll
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\refint\proje ndp.dll
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.pdb
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\proje ndp.genruntimeconfig.cache
+C:\Users\semih\source\repos\proje ndp\proje ndp\obj\Debug\net6.0-windows\ref\proje ndp.dll

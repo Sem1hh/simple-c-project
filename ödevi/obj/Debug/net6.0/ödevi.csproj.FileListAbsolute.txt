@@ -1,0 +1,12 @@
+C:\Users\semih\source\repos\proje ndp\ödevi\bin\Debug\net6.0\ödevi.deps.json
+C:\Users\semih\source\repos\proje ndp\ödevi\bin\Debug\net6.0\ödevi.dll
+C:\Users\semih\source\repos\proje ndp\ödevi\bin\Debug\net6.0\ödevi.pdb
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.csproj.AssemblyReference.cache
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.AssemblyInfoInputs.cache
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.AssemblyInfo.cs
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.csproj.CoreCompileInputs.cache
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.dll
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\refint\ödevi.dll
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ödevi.pdb
+C:\Users\semih\source\repos\proje ndp\ödevi\obj\Debug\net6.0\ref\ödevi.dll

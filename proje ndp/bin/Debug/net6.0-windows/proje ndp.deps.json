@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "proje ndp/1.0.0": {
+        "dependencies": {
+          "ödevi": "1.0.0"
+        },
+        "runtime": {
+          "proje ndp.dll": {}
+        }
+      },
+      "ödevi/1.0.0": {
+        "runtime": {
+          "ödevi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "proje ndp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ödevi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
